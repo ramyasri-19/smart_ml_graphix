@@ -1,0 +1,14 @@
+# Ignore Python bytecode files and cache directories
+__pycache__/
+*.pyc
+*.pyo
+*.pkl
+*.joblib
+*.json
+*.tsv
+
+
+# Ignore virtual environment folder
+python_venv/
+
+sync.bat
